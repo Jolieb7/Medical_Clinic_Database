@@ -1,0 +1,277 @@
+.appointments-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.08);
+}
+
+.appointments-container h2 {
+  color: #204969;
+  margin-bottom: 25px;
+}
+
+.doctor-selector, .filters {
+  margin-top: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.doctor-list {
+  list-style: none;
+  padding: 0;
+}
+
+.doctor-list li {
+  padding: 10px;
+  background: #e8f0fe;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.doctor-list li:hover {
+  background-color: #d2e3fc;
+}
+.slot-list {
+  padding: 0;
+  margin-top: 10px;
+}
+
+.slot-item {
+  list-style: none;
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.slot-item:hover {
+  background-color: #e6f0ff;
+}
+
+.slot-item.selected {
+  background-color: #cce0ff;
+  border-color: #4a90e2;
+}
+.appointments-container {
+padding: 20px;
+background-color: #fff;
+border-radius: 8px;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+width: 100%;
+max-width: 800px;
+margin: 0 auto;
+}
+
+.options {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.options h2 {
+color: #1a5276;
+margin-bottom: 30px;
+font-size: 28px;
+}
+
+.appointment-buttons {
+display: flex;
+flex-direction: column;
+gap: 20px;
+width: 100%;
+max-width: 500px;
+}
+
+.appointment-option-btn {
+display: flex;
+align-items: center;
+padding: 20px 25px;
+background-color: #f8f9fa;
+border: 2px solid #e9ecef;
+border-radius: 10px;
+cursor: pointer;
+transition: all 0.3s ease;
+font-size: 18px;
+text-align: left;
+}
+
+.appointment-option-btn:hover {
+background-color: #e9f7fe;
+border-color: #3498db;
+transform: translateY(-2px);
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-option-btn .icon {
+font-size: 24px;
+margin-right: 15px;
+}
+
+.appointment-option-btn .text {
+font-weight: 500;
+color: #333;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+.appointment-option-btn {
+  padding: 15px 20px;
+  font-size: 16px;
+}
+
+.appointment-option-btn .icon {
+  font-size: 20px;
+}
+}
+.appointments-container {
+padding: 30px;
+background-color: #fff;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+width: 100%;
+max-width: 800px;
+margin: 20px auto;
+}
+
+.options {
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+}
+
+.options h2 {
+color: #1a5276;
+margin-bottom: 40px;
+font-size: 32px;
+font-weight: 700;
+text-align: center;
+}
+
+.large-buttons-container {
+display: flex;
+flex-direction: column;
+gap: 25px;
+width: 100%;
+max-width: 550px;
+}
+
+.large-button {
+width: 100%;
+padding: 0;
+border: none;
+border-radius: 12px;
+cursor: pointer;
+transition: all 0.3s ease;
+overflow: hidden;
+background: none;
+height: 90px;
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.large-button:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.button-content {
+display: flex;
+align-items: center;
+background-color: #f8f9fa;
+height: 100%;
+padding: 0 30px;
+border: 2px solid #e9ecef;
+border-radius: 12px;
+}
+
+.book-button .button-content {
+background-color: #e3f2fd;
+border-color: #64b5f6;
+}
+
+.book-button:hover .button-content {
+background-color: #bbdefb;
+border-color: #42a5f5;
+}
+
+.view-button .button-content {
+background-color: #e8f5e9;
+border-color: #81c784;
+}
+
+.view-button:hover .button-content {
+background-color: #c8e6c9;
+border-color: #66bb6a;
+}
+
+.button-icon {
+font-size: 30px;
+margin-right: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.button-text {
+font-size: 22px;
+font-weight: 600;
+color: #333;
+flex-grow: 1;
+text-align: left;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+.appointments-container {
+  padding: 20px;
+}
+
+.large-button {
+  height: 70px;
+}
+
+.button-text {
+  font-size: 18px;
+}
+
+.button-icon {
+  font-size: 24px;
+}
+}
+
+.confirm-appointment-btn {
+  background-color: #0cc402; 
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confirm-appointment-btn:hover {
+  background-color: #00b34e;
+}
+
+.confirm-appointment-btn:disabled {
+  background-color: #007BFF;
+  opacity: 0.6;
+  cursor: not-allowed;
+}

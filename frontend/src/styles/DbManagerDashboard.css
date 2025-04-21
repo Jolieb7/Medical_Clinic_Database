@@ -1,0 +1,136 @@
+.db-dashboard-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAVBAR */
+.db-dashboard-page .db-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #004080;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.db-dashboard-page .db-navbar h2 {
+  margin: 0;
+  color: white;
+  font-size: 1.5rem;
+}
+
+/* LOGOUT BUTTON - Scoped */
+.db-dashboard-page .logout-btn {
+  background-color: #013365;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  right: 80px;
+  top: 20px;
+}
+
+.db-dashboard-page .logout-btn:hover {
+  background-color: #002041;
+}
+
+/* WRAPPER */
+.db-dashboard-page .db-dashboard-wrapper {
+  padding-top: 140px;
+  padding-bottom: 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TABS */
+.db-dashboard-page .tab-buttons {
+  position: relative;
+  left: 13%;
+  transform: translateX(-50%);
+  background: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.db-dashboard-page .tab-buttons button {
+  padding: 14px 28px;         
+  font-size: 16px;          
+  font-weight: 600;
+  color: #004080;
+  border: 2px solid #0077cc;
+  background-color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;            
+}
+
+.db-dashboard-page .tab-buttons button:hover,
+.db-dashboard-page .tab-buttons button.active {
+  background-color: #0077cc;
+  color: white;
+}
+
+/* MAIN CARD CONTAINER */
+.db-dashboard-page .db-dashboard-content {
+  max-width: 1200px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  margin: 20px auto;
+  text-align: center;
+}
+
+/* INFO BOX */
+.db-dashboard-page .db-info-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.db-dashboard-page .db-info-box p {
+  margin-bottom: 10px;
+}
+
+/* TEXT STYLES */
+.db-dashboard-page .section-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #0b4885;
+  margin-bottom: 16px;
+}
+
+.db-dashboard-page .error-message {
+  color: #d32f2f;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.db-dashboard-page .success-message {
+  color: #388e3c;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-align: center;
+}

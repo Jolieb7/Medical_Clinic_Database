@@ -1,0 +1,202 @@
+/* About.css with improved readability */
+/* About.css optimized for hexagon background */
+/* About Page Specific Styles */
+.about {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+/* Navbar styling */
+.about .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #004080e6; /* Dark navy blue */
+  padding: 1rem 2rem;
+  color: white;
+}
+
+.about .logo {
+  display: flex;
+  align-items: center;
+}
+
+.about .logo img {
+  height: 40px;
+  margin-right: 1rem;
+}
+
+.about .logo h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: white;
+}
+
+.about .logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.about .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+}
+
+.about .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.about .nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.about-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  color: #00264d;
+  margin-bottom: 0.5rem;
+}
+
+.about-header p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* About intro section */
+.about-intro {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Mission and values section */
+.mission-values {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  background-color: #00509e; /* Medium blue background */
+  border-radius: 8px;
+  padding: 2rem;
+  color: white;
+}
+
+.mission-image {
+  flex: 1;
+}
+
+.mission-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.mission-content {
+  flex: 1;
+}
+
+.value-item {
+  margin-bottom: 1.5rem;
+}
+
+.value-item h3 {
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+/* Insurance section */
+.insurance-section {
+  background-color: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.insurance-section h2 {
+  color: #00264d;
+  margin-bottom: 1rem;
+}
+
+.insurance-list {
+  margin: 1.5rem 0;
+}
+
+.insurance-list ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.insurance-list li {
+  background-color: #0084ff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+/* Footer */
+.footer {
+  background-color: #004080e6; /* Dark navy blue */
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.locations {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 1.5rem auto 0;
+}
+
+.location {
+  margin-bottom: 1rem;
+}
+
+.location strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* Make sure this CSS is scoped to only affect the about page */
+.about h1, .about h2, .about h3, .about p, .about ul, .about li {
+  margin-top: 0;
+}
